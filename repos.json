@@ -1,38 +1,24 @@
-[  {
-    "kernelSource": {
-      "name": "MikasaNethunter",
-      "repo": "https://github.com/noophyy/mikasa_kernel_realme2_c1.git",
-      "branch": "Light",
-      "device": "mikasa"
-    },
-    "withKernelSU": false,
-    "toolchains": [
+[
+  {
+    "model": "OnePlus 10 Pro (sm8450)",
+    "repo": "github.com",
+    "branch": "oneplus/sm8450_u_14.0.0_oneplus_10pro",
+    "config": "build.config.msm.waipio",
+    "arch": "arm64",
+    "compiler": "clang",
+    "version": "14.0.0",
+    "extra_repos": [
       {
-        "repo": "https://android.googlesource.com/platform/prebuilts/gas/linux-x86",
-        "branch": "master",
-        "name": "gas"
+        "repo": "github.com",
+        "branch": "oneplus/sm8450_u_14.0.0_oneplus_10pro",
+        "path": "kernel_platform/common"
       },
       {
-        "repo": "https://github.com/kdrag0n/proton-clang.git",
-        "branch": "master",
-        "name": "clang"
+        "repo": "github.com",
+        "branch": "oneplus/sm8450_u_14.0.0_oneplus_10pro",
+        "path": "kernel_platform/msm-kernel"
       }
-    ],
-    "params": {
-      "ARCH": "arm64",
-      "CROSS_COMPILE": "aarch64-linux-gnu-",
-      "CROSS_COMPILE_ARM32": "arm-linux-gnueabi-",
-      "CROSS_COMPILE_COMPAT": "arm-linux-gnueabi-",
-      "CLANG_TRIPLE": "aarch64-linux-gnu-",
-      "AR": "llvm-ar",
-      "OBJDUMP": "llvm-objdump",
-      "STRIP": "llvm-strip",
-      "OBJCOPY": "llvm-objcopy",
-      "NM": "llvm-nm",
-      "CC": "clang"
-    },
-    "extraParams": {
-      "KEEP": ""
-    }
+    ]
   }
 ]
+
